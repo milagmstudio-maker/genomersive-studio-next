@@ -245,6 +245,14 @@ export const WORKS: Work[] = [
     year: 2026,
   },
   {
+    id: "w-047",
+    title: "【 #雑談 】きみたちは何してる？？？燐灰石は寝てる！！【#新人vtuber / #ネオまさる家】",
+    artist: "燐灰石アパ",
+    category: "OBS AUDIO",
+    youtubeId: "BBhoo3paB94",
+    year: 2026,
+  },
+  {
     id: "w-016",
     title: "【耐久歌枠】チャンネル登録4000人耐久!?",
     artist: "朱瀬オト",
