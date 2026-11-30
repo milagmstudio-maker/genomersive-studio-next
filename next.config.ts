@@ -18,6 +18,9 @@ const nextConfig: NextConfig = {
         destination: "https://genomersivestudio.com/:path*",
         permanent: true,
       },
+      // 削除したページ（2026-11-30）。外部や検索結果に残ったリンクを近いページへ送る
+      { source: "/case/nijyuna", destination: "/works", permanent: true },
+      { source: "/works/production", destination: "/works", permanent: true },
     ];
   },
 };

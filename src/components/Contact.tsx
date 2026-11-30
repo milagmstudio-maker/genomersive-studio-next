@@ -14,7 +14,6 @@ const INQUIRY_TYPES = [
   "OBS Audio / 配信音響設計",
   "Binaural",
   "Audio Edit / 整音",
-  "Creative Direction",
   "その他相談",
 ] as const;
 

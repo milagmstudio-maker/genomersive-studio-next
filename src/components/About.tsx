@@ -8,7 +8,7 @@ export function About() {
       className="relative z-10 px-6 md:px-12 lg:px-20 py-24 md:py-32"
     >
       <div className="mx-auto max-w-5xl">
-        <TopSectionHeading index="006" en="ABOUT" ja="MiLaについて" lead="「誰に頼むか」で音は変わります。だから先に、人の話をします。" />
+        <TopSectionHeading index="005" en="ABOUT" ja="MiLaについて" lead="「誰に頼むか」で音は変わります。だから先に、人の話をします。" />
 
         <div className="grid gap-12 lg:grid-cols-[1fr_1fr]">
           {/* Profile */}

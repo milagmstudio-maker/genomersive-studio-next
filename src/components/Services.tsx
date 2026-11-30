@@ -23,7 +23,6 @@ const CATEGORY_LABELS: { key: Category; jp: string }[] = [
   { key: "OBS AUDIO", jp: "OBS Audio / 配信音響設計" },
   { key: "BINAURAL", jp: "Binaural" },
   { key: "AUDIO EDIT", jp: "Audio Edit / 整音" },
-  { key: "CREATIVE DIRECTION", jp: "Creative Direction" },
 ];
 
 export function Services() {
@@ -38,7 +37,6 @@ export function Services() {
     "OBS AUDIO": null,
     BINAURAL: null,
     "AUDIO EDIT": null,
-    "CREATIVE DIRECTION": null,
   });
 
   const [units, setUnits] = useState<Record<string, number>>(() => {
@@ -188,7 +186,7 @@ export function Services() {
           index="003"
           kicker="PRICING SIMULATOR"
           title="Services."
-          lead="音響制作の6つの入口。内容と素材を確認したうえで、対応可否・金額・納期をご案内します。"
+          lead="音響制作の5つの入口。内容と素材を確認したうえで、対応可否・金額・納期をご案内します。"
         />
 
         <div className="grid gap-12 lg:grid-cols-[1fr_380px]">

@@ -269,14 +269,6 @@ export const WORKS: Work[] = [
     year: 2025,
   },
   {
-    id: "w-020",
-    title: "にじゅな",
-    artist: "にじゅな",
-    category: "PRODUCTION",
-    youtubeId: "ZmR9zQ7U8Ks",
-    year: 2025,
-  },
-  {
     id: "w-021",
     title: "熱異常",
     artist: "いよわ covered by 半島キタ",

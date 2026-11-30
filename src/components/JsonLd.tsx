@@ -20,7 +20,6 @@ const schema = {
         "OBS Audio",
         "Binaural Audio",
         "Audio Editing",
-        "Creative Direction",
         "Audio Production",
         "VTuber Support",
         "Live Streaming Audio",
@@ -31,7 +30,7 @@ const schema = {
       "@id": `${BASE}/#service`,
       name: "Genomersive Studio",
       description:
-        "Vocal Mix・Para Mix・OBS Audio・Binaural・Audio Edit・Creative Directionを提供する音響制作スタジオ。",
+        "Vocal Mix・Para Mix・OBS Audio・Binaural・Audio Editを提供する音響制作スタジオ。",
       url: BASE,
       provider: { "@id": `${BASE}/#person` },
       areaServed: "JP",
@@ -42,7 +41,6 @@ const schema = {
         "OBS Audio / 配信音響設計",
         "Binaural",
         "Audio Edit / 整音",
-        "Creative Direction",
       ],
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -109,16 +107,6 @@ const schema = {
               name: "Audio Edit / 整音",
               description:
                 "整音、ノイズ除去、音量調整、素材修復で音声素材を使いやすい状態へ整える。",
-            },
-            availability: "https://schema.org/InStock",
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Creative Direction",
-              description:
-                "投稿導線、企画整理、見せ方など、音を整えたあとの次の一歩を一緒に整理する。",
             },
             availability: "https://schema.org/InStock",
           },

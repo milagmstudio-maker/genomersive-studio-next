@@ -36,13 +36,6 @@ const SERVICES = [
     description:
       "整音、ノイズ除去、音量調整、素材修復で、音声を使いやすい状態へ整えます。",
   },
-  {
-    en: "CREATIVE DIRECTION",
-    jp: "Creative Direction",
-    price: "個別相談",
-    description:
-      "投稿導線、企画整理、見せ方など、音を整えたあとの次の一歩を一緒に整理します。",
-  },
 ];
 
 export function ServicesTeaser() {
@@ -52,7 +45,7 @@ export function ServicesTeaser() {
       className="relative z-10 px-6 md:px-12 lg:px-20 py-24 md:py-32"
     >
       <div className="mx-auto max-w-5xl">
-        <TopSectionHeading index="004" en="SERVICES" ja="できること" lead="音響制作から、作品や配信を届けるための次の一歩まで。" />
+        <TopSectionHeading index="003" en="SERVICES" ja="できること" lead="音響制作から、作品や配信を届けるための次の一歩まで。" />
 
         <ul className="divide-y divide-white/30 border-y border-white/30">
           {SERVICES.map((s) => (
