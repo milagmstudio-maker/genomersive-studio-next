@@ -41,7 +41,6 @@ VTuber・歌い手・配信者向けの音響制作スタジオ（Vocal Mix / Pa
 | `/works` | `src/app/works/page.tsx` → `Works.tsx` | 実績一覧（ALL）。ページ送りあり（ページ番号はURLに載らない） |
 | `/works/vocal-mix` など | `src/app/works/[category]/page.tsx` | カテゴリ別の実績。タブを押すとURLが変わる。実績が1件以上あるカテゴリだけ自動で作られ、0件のカテゴリのURLは404（例: 今は `/works/para-mix`）。ページごとのタイトル・説明文は同ファイルの `META` |
 | `/services` | `src/app/services/page.tsx` | `Services`（料金シミュレーター）→ `Flow`（依頼の流れ）→ `Faq`（8問）→ `CtaBand` |
-| `/case/nijyuna` | `src/app/case/nijyuna/page.tsx` | ケーススタディ CASE 001：にじゅな |
 | `/blog`, `/blog/[id]` | `src/app/blog/` | microCMSのブログ。記事末に `BlogCta` |
 | `/contact` | `src/app/contact/page.tsx` → `Contact.tsx` | お問い合わせフォーム |
 | `/notes` | `src/app/notes/page.tsx` | ご依頼に関する留意事項（お支払い / 素材の準備 / 修正と納期 / ご連絡 / 作品の公開 / 実績掲載 / キャンセル・改定） |
@@ -54,11 +53,10 @@ VTuber・歌い手・配信者向けの音響制作スタジオ（Vocal Mix / Pa
 | No. | コンポーネント | 見出し・コピー |
 |-----|----------------|----------------|
 | 001 | `Hero` | 肩書き「SOUND ENGINEER / DIRECTOR / PRODUCER」（経歴の順）→ 名前（Archivo 極太の2段。背景の波は全ページ網点で見せる＝`AmbientVideo.tsx`（明るさの差はページごとの幕で付ける）。肩書きは明るい網点に重なるので後ろに暗がりを敷き、「料金を見る」も中を暗く塗っている）→「音を整え、活動の次の一歩まで。」→「SOUND STUDIO FOR EVERY VOICE／声と音で活動する、すべての人へ」→ ボタン「実績を聴く」（白塗り）「料金を見る」（枠線） |
-| 002 | `SelectedWorks` | SELECTED WORKS / 代表作「言葉より先に、耳で確かめてください。」（002〜006の見出しは `TopSectionHeading`：番号＋和文の小ラベルの下に英字を極太で大きく） |
-| 003 | `CaseStudy` | CASE STUDY / プロデュース事例「数を並べるより、一つの物語を深く。」（にじゅな） |
-| 004 | `ServicesTeaser` | SERVICES / できること（6サービス＋「料金シミュレーターで概算を出す」） |
-| 005 | `Philosophy` | PHILOSOPHY / サービス思想「納品して終わりではなく、次の一歩が見えるところまで。」 |
-| 006 | `About` | ABOUT / MiLaについて「『誰に頼むか』で音は変わります。」500+ WORKS / 2022〜 / OBSアフター2ヶ月 |
+| 002 | `SelectedWorks` | SELECTED WORKS / 代表作「言葉より先に、耳で確かめてください。」（002〜005の見出しは `TopSectionHeading`：番号＋和文の小ラベルの下に英字を極太で大きく） |
+| 003 | `ServicesTeaser` | SERVICES / できること（5サービス＋「料金シミュレーターで概算を出す」） |
+| 004 | `Philosophy` | PHILOSOPHY / サービス思想「納品して終わりではなく、次の一歩が見えるところまで。」 |
+| 005 | `About` | ABOUT / MiLaについて「『誰に頼むか』で音は変わります。」500+ WORKS / 2022〜 / OBSアフター2ヶ月 |
 | — | `Notices` | ブログ最新記事 |
 | — | `CtaBand` | GET IN TOUCH「まずは、相談から。」→ 締め「忘れられない音にする。」 |
 
@@ -70,7 +68,7 @@ VTuber・歌い手・配信者向けの音響制作スタジオ（Vocal Mix / Pa
 
 - `ReasonCards.tsx` — About の中の「3つの強み」カード
 - `SplitText.tsx` — Hero の文字アニメーション（単語の途中では折り返さない）
-- `TopSectionHeading.tsx` — トップ002〜006のセクション見出し
+- `TopSectionHeading.tsx` — トップ002〜005のセクション見出し
 - `SectionLabel.tsx` — Works / Services のセクション見出し
 - `WorkCard.tsx` / `WorkModal.tsx` — 実績カードと再生モーダル
 - `BlogContent.tsx` — ブログ本文
@@ -88,7 +86,7 @@ VTuber・歌い手・配信者向けの音響制作スタジオ（Vocal Mix / Pa
   id: "w-045",            // 連番（現在の最大は w-044）
   title: "曲名",
   artist: "原曲アーティスト covered by タレント名",
-  category: "VOCAL MIX", // "VOCAL MIX" | "PARA MIX" | "OBS AUDIO" | "PRODUCTION"
+  category: "VOCAL MIX", // "VOCAL MIX" | "PARA MIX" | "OBS AUDIO" | "PRODUCTION"（PRODUCTIONは2026-11-30に実績を外し、今は0件）
   youtubeId: "XXXXXXXXXXX", // YouTubeの v= 以降のID（サムネは自動取得）
   year: 2026,
 },
@@ -187,7 +185,7 @@ Worker名: `genomersive-studio-next`（旧URL `genomersive-studio-next.mila-gmst
 
 - **正規ドメイン**: `https://genomersivestudio.com`（Cloudflare Registrar）
 - **旧URL転送**: workers.dev → 本番ドメイン（308）。`next.config.ts` の `redirects()` に `has: [{ type: "host", ... }]` を指定して実装
-- **sitemap**: `/sitemap.xml`（静的7ページ: `/` `/works` `/case/nijyuna` `/services` `/blog` `/contact` `/notes` ＋ 実績のあるカテゴリページ ＋ microCMSのブログ記事）
+- **sitemap**: `/sitemap.xml`（静的6ページ: `/` `/works` `/services` `/blog` `/contact` `/notes` ＋ 実績のあるカテゴリページ ＋ microCMSのブログ記事）
 - **構造化データ**: `JsonLd.tsx`（Person / Organization / サービス一覧＋料金）
 - **Google Search Console**: ドメインプロパティ登録済み（確認コード: `yC1SsnbYlhUxLauGhdw287HDdaywwZMntUBhEbCmPBE`）
 
@@ -233,3 +231,8 @@ Worker名: `genomersive-studio-next`（旧URL `genomersive-studio-next.mila-gmst
 - 見た目を変えたら、デスクトップとスマホの両方で確認する
 - Cloudflare Workers環境なので、Node.js固有API（`fs` など）はランタイムで使えない
 - 背景シェーダーの作業は `.agents/skills/shader-bg-fx/SKILL.md` を使える
+
+
+## 2026-11-30 プロデュース関連の削除
+
+トップの CASE STUDY（にじゅな）、`/case/nijyuna` ページとキービジュアル画像、実績の PRODUCTION（w-020 にじゅな）、サービスの Creative Direction を削除した。`/case/nijyuna` と `/works/production` は `next.config.ts` で `/works` へ恒久リダイレクトしている。

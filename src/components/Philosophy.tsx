@@ -7,7 +7,7 @@ export function Philosophy() {
       className="relative z-10 px-6 py-24 md:px-12 md:py-32 lg:px-20"
     >
       <div className="mx-auto max-w-5xl">
-        <TopSectionHeading index="005" en="PHILOSOPHY" ja="サービス思想" />
+        <TopSectionHeading index="004" en="PHILOSOPHY" ja="サービス思想" />
 
         <div className="relative overflow-hidden border border-white/30 bg-black/30 px-6 py-10 backdrop-blur-sm md:px-12 md:py-14">
           <span

@@ -3,8 +3,7 @@ export type ServiceCategory =
   | "PARA MIX"
   | "OBS AUDIO"
   | "BINAURAL"
-  | "AUDIO EDIT"
-  | "CREATIVE DIRECTION";
+  | "AUDIO EDIT";
 
 export type Plan = {
   id: string;
@@ -165,14 +164,6 @@ export const PLANS: Plan[] = [
     basePrice: 0,
     description:
       "整音、ノイズ除去、音量調整、素材修復に対応。音声素材を作品や投稿に使いやすい状態へ整えます。",
-  },
-  {
-    id: "p-creative-direction",
-    name: "Creative Direction",
-    category: "CREATIVE DIRECTION",
-    basePrice: 0,
-    description:
-      "投稿導線、企画整理、見せ方の相談など、音を整えたあとの活動の使い方と次の一歩を一緒に整理します。",
   },
 ];
 

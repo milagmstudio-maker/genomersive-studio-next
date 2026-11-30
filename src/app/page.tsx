@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { Hero } from "@/components/Hero";
 import { SelectedWorks } from "@/components/SelectedWorks";
-import { CaseStudy } from "@/components/CaseStudy";
 import { ServicesTeaser } from "@/components/ServicesTeaser";
 import { Philosophy } from "@/components/Philosophy";
 import { About } from "@/components/About";
@@ -20,7 +19,6 @@ export default function Home() {
     <>
       <Hero />
       <SelectedWorks />
-      <CaseStudy />
       <ServicesTeaser />
       <Philosophy />
       <About />

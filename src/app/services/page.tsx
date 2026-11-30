@@ -7,7 +7,7 @@ export const metadata = {
   alternates: { canonical: "/services" },
   title: "音響制作サービス・料金｜Genomersive Studio",
   description:
-    "Vocal Mix、Para Mix、OBS Audio、Binaural、Audio Edit、Creative Directionのサービス内容と受付の流れをご案内します。",
+    "Vocal Mix、Para Mix、OBS Audio、Binaural、Audio Editのサービス内容と受付の流れをご案内します。",
   openGraph: {
     title: "音響制作サービス — Genomersive Studio",
     description: "作品や配信が届く状態になるところまでサポートします。",
