@@ -237,6 +237,14 @@ export const WORKS: Work[] = [
     year: 2025,
   },
   {
+    id: "w-046",
+    title: "魅了される歌枠【#村雨翠/ヴィラン系Vtuber】",
+    artist: "村雨翠",
+    category: "OBS AUDIO",
+    youtubeId: "rMc3nMvxvTo",
+    year: 2026,
+  },
+  {
     id: "w-016",
     title: "【耐久歌枠】チャンネル登録4000人耐久!?",
     artist: "朱瀬オト",
