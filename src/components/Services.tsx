@@ -541,6 +541,11 @@ function PlanTile({
         <div className="mt-1 font-mono text-[11px] tracking-[0.18em] text-accent-text">
           {priceLabel}
         </div>
+        {plan.priceNote && (
+          <p className="mt-2 text-[13px] leading-relaxed text-foreground/95">
+            {plan.priceNote}
+          </p>
+        )}
         <p className="mt-3 text-[13px] leading-relaxed text-foreground/90">
           {plan.description}
         </p>

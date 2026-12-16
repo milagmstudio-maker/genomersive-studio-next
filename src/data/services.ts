@@ -13,6 +13,8 @@ export type Plan = {
   basePrice: number;
   /** Show "〜" suffix indicating "starting from" */
   startsFrom?: boolean;
+  /** 料金のすぐ下に出す補足（見積りの考え方など） */
+  priceNote?: string;
   description: string;
   /** Optional unit-based extras (Para Mix tracks, Collab members, etc.) */
   extra?: {
@@ -106,7 +108,10 @@ export const PLANS: Plan[] = [
     id: "p-obs-audio",
     name: "OBS Audio / 配信音響設計",
     category: "OBS AUDIO",
-    basePrice: 30000,
+    basePrice: 10000,
+    startsFrom: true,
+    priceNote:
+      "雑談配信のマイク音響の調整から。ゲーム配信・歌枠・ASMRなど、配信の内容や構成に合わせてお見積りします。",
     description:
       "雑談、ゲーム配信、歌枠、ASMR配信に合わせて、声・BGM・ゲーム音・効果音が視聴者に聞きやすく届く音響を設計します。アフターサポート2ヶ月付き。",
   },
